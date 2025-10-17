@@ -1,0 +1,9 @@
+{
+  "database": {
+    "connectionString": "postgresql://postgres:admin@127.0.0.1:5432/redikru-db"
+  },
+  "migrations": {
+    "dir": "./src/migrations",
+    "table": "./src/migrations"
+  }
+}
